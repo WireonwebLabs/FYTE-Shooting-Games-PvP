@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FYTE-Shooting-Games-PvP?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FYTE-Shooting-Games-PvP/total?style=flat-square" alt="Downloads" /></p>
 
-**FYTE** — FYTE: Elite Multiplayer FPS. Join the action, dominate the arena, and win big!
+**FYTE** — FYTE: элитный многопользовательский шутер от первого лица. Присоединяйтесь к действию, доминируйте на арене и выигрывайте по-крупному!
 
-[**⬇ Download FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [Все версии](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [Сайт](https://wireonweblabs.netlify.app/app/fyte)
+[**⬇ Скачать FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [Все версии](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [Сайт](https://wireonweblabs.netlify.app/app/fyte)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FYTE banner" />
@@ -22,11 +22,11 @@
 
 ## Возможности
 
-- **Shared Multiplayer Mechanics:** Engage in multiplayer matchmaking frameworks, track your performance, and view global player rankings on shared leaderboards.
-- **Structured Player Progression:** Log in daily to complete operational milestones, track your growth with our integrated player profile system, and review your personal skill ratings.
-- **Sleek Interface Design:** Experience smooth navigation using our optimized neon-themed layout, built for fluid transitions and maximum performance across modern devices.
-- **Customization Systems:** Unlock and personalize multiple virtual equipment categories, ranging from tactical rifles to defensive gear.
-- **Scheduled Milestones:** Participate in organized weekly challenges and structured seasonal ranking events.
+- **Общая многопользовательская механика:** Участвуйте в многопользовательских системах подбора игроков, отслеживайте свои результаты и просматривайте глобальные рейтинги игроков в общих таблицах лидеров.
+- **Структурированный прогресс игрока:** Заходите в систему ежедневно, чтобы выполнять основные этапы работы, отслеживать свой рост с помощью нашей интегрированной системы профилей игроков и просматривать свои личные рейтинги навыков.
+- **Изящный дизайн интерфейса:** Оцените плавную навигацию с помощью нашей оптимизированной неоновой раскладки, созданной для плавных переходов и максимальной производительности на современных устройствах.
+- **Системы кастомизации:** Разблокируйте и персонализируйте несколько категорий виртуального снаряжения — от тактических винтовок до защитного снаряжения.
+- **Запланированные этапы:** Участвуйте в организованных еженедельных соревнованиях и структурированных сезонных рейтинговых мероприятиях.
 
 ## Как установить
 

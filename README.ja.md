@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FYTE-Shooting-Games-PvP?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FYTE-Shooting-Games-PvP/total?style=flat-square" alt="Downloads" /></p>
 
-**FYTE** — FYTE: Elite Multiplayer FPS. Join the action, dominate the arena, and win big!
+**FYTE** — FYTE：エリートマルチプレイヤーFPS。アクションに参加してアリーナを制覇し、大勝利を収めよう！
 
-[**⬇ Download FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/fyte)
+[**⬇ FYTE APK をダウンロード**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [すべてのリリース](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [ウェブサイト](https://wireonweblabs.netlify.app/app/fyte)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FYTE banner" />
@@ -22,11 +22,11 @@
 
 ## 主な機能
 
-- **Shared Multiplayer Mechanics:** Engage in multiplayer matchmaking frameworks, track your performance, and view global player rankings on shared leaderboards.
-- **Structured Player Progression:** Log in daily to complete operational milestones, track your growth with our integrated player profile system, and review your personal skill ratings.
-- **Sleek Interface Design:** Experience smooth navigation using our optimized neon-themed layout, built for fluid transitions and maximum performance across modern devices.
-- **Customization Systems:** Unlock and personalize multiple virtual equipment categories, ranging from tactical rifles to defensive gear.
-- **Scheduled Milestones:** Participate in organized weekly challenges and structured seasonal ranking events.
+- **共有マルチプレイヤーメカニクス:** マルチプレイヤーのマッチメイキングフレームワークに参加し、パフォーマンスを追跡し、共有リーダーボードでグローバルプレイヤーランキングを表示します。
+- **体系的なプレイヤーの成長:** 毎日ログインして運用上のマイルストーンを達成し、統合されたプレイヤープロフィールシステムで成長を追跡し、個人のスキル評価を確認しましょう。
+- **洗練されたインターフェースデザイン:** スムーズなトランジションと最新デバイスでの最高のパフォーマンスを実現するために設計された、ネオンをテーマにした最適化されたレイアウトで、スムーズなナビゲーションを体験してください。
+- **カスタマイズシステム:** タクティカルライフルから防具まで、さまざまな仮想装備カテゴリーのロックを解除してカスタマイズしましょう。
+- **予定されているマイルストーン:** 毎週開催されるチャレンジや、体系化された季節ごとのランキングイベントに参加しましょう。
 
 ## インストール方法
 

@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FYTE-Shooting-Games-PvP?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FYTE-Shooting-Games-PvP/total?style=flat-square" alt="Downloads" /></p>
 
-**FYTE** — FYTE: Elite Multiplayer FPS. Join the action, dominate the arena, and win big!
+**FYTE** — FYTE : FPS multijoueur d'élite. Rejoignez l'action, dominez l'arène et gagnez gros !
 
-[**⬇ Download FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [Site web](https://wireonweblabs.netlify.app/app/fyte)
+[**⬇ Télécharger FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [Toutes les versions](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [Site web](https://wireonweblabs.netlify.app/app/fyte)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FYTE banner" />
@@ -22,11 +22,11 @@
 
 ## Fonctionnalités
 
-- **Shared Multiplayer Mechanics:** Engage in multiplayer matchmaking frameworks, track your performance, and view global player rankings on shared leaderboards.
-- **Structured Player Progression:** Log in daily to complete operational milestones, track your growth with our integrated player profile system, and review your personal skill ratings.
-- **Sleek Interface Design:** Experience smooth navigation using our optimized neon-themed layout, built for fluid transitions and maximum performance across modern devices.
-- **Customization Systems:** Unlock and personalize multiple virtual equipment categories, ranging from tactical rifles to defensive gear.
-- **Scheduled Milestones:** Participate in organized weekly challenges and structured seasonal ranking events.
+- **Mécaniques multijoueurs partagées:** Participez à des cadres de matchmaking multijoueur, suivez vos performances et consultez les classements mondiaux des joueurs sur les classements partagés.
+- **Progression structurée du joueur:** Connectez-vous quotidiennement pour franchir les étapes opérationnelles, suivre votre croissance grâce à notre système de profil de joueur intégré et consulter vos évaluations de compétences personnelles.
+- **Conception d'interface élégante:** Faites l'expérience d'une navigation fluide grâce à notre mise en page optimisée sur le thème des néons, conçue pour des transitions fluides et des performances maximales sur les appareils modernes.
+- **Systèmes de personnalisation:** Débloquez et personnalisez plusieurs catégories d'équipement virtuel, allant des fusils tactiques aux équipements défensifs.
+- **Jalons programmés:** Participez à des défis hebdomadaires organisés et à des événements de classement saisonnier structurés.
 
 ## Comment installer
 
@@ -39,4 +39,4 @@
 
 Créé par [WireonwebLabs](https://wireonweblabs.netlify.app) · Assistance: wireonweblabs@gmail.com
 
-<sub>Mots-clés: fyte, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>Mots-clés: fête, décontracté et sportif, jeux Android, jeux mobiles, télécharger l'apk</sub>

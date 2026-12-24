@@ -8,9 +8,9 @@
 
 <p align="center"><img src="https://img.shields.io/badge/Android-APK-brightgreen?style=flat-square" alt="Android APK" /> <img src="https://img.shields.io/github/v/release/WireonwebLabs/FYTE-Shooting-Games-PvP?style=flat-square&amp;label=version" alt="Latest version" /> <img src="https://img.shields.io/github/downloads/WireonwebLabs/FYTE-Shooting-Games-PvP/total?style=flat-square" alt="Downloads" /></p>
 
-**FYTE** — FYTE: Elite Multiplayer FPS. Join the action, dominate the arena, and win big!
+**FYTE** — FYTE：精英多人第一人称射击游戏。加入行动，称霸竞技场，赢得大奖！
 
-[**⬇ Download FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [全部版本](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [官方网站](https://wireonweblabs.netlify.app/app/fyte)
+[**⬇ 下载 FYTE APK**](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases/download/v15/FYTE-v15.apk) · [全部版本](https://github.com/WireonwebLabs/FYTE-Shooting-Games-PvP/releases) · [官方网站](https://wireonweblabs.netlify.app/app/fyte)
 
 <p align="center">
   <img src="assets/banner.webp" width="100%" alt="FYTE banner" />
@@ -22,11 +22,11 @@
 
 ## 功能亮点
 
-- **Shared Multiplayer Mechanics:** Engage in multiplayer matchmaking frameworks, track your performance, and view global player rankings on shared leaderboards.
-- **Structured Player Progression:** Log in daily to complete operational milestones, track your growth with our integrated player profile system, and review your personal skill ratings.
-- **Sleek Interface Design:** Experience smooth navigation using our optimized neon-themed layout, built for fluid transitions and maximum performance across modern devices.
-- **Customization Systems:** Unlock and personalize multiple virtual equipment categories, ranging from tactical rifles to defensive gear.
-- **Scheduled Milestones:** Participate in organized weekly challenges and structured seasonal ranking events.
+- **共享多人游戏机制:** 参与多人匹配框架、跟踪您的表现并在共享排行榜上查看全球玩家排名。
+- **结构化的球员进步:** 每天登录以完成运营里程碑，使用我们的集成玩家档案系统跟踪您的成长，并查看您的个人技能评级。
+- **时尚的界面设计:** 使用我们优化的霓虹灯主题布局体验流畅的导航，该布局专为现代设备的流畅过渡和最佳性能而设计。
+- **定制系统:** 解锁和个性化多个虚拟装备类别，从战术步枪到防御装备。
+- **预定的里程碑:** 参加有组织的每周挑战和结构化的季节性排名活动。
 
 ## 安装方法
 
@@ -39,4 +39,4 @@
 
 开发团队 [WireonwebLabs](https://wireonweblabs.netlify.app) · 支持邮箱: wireonweblabs@gmail.com
 
-<sub>关键词: fyte, casual & sports, android games, mobile gaming, apk download</sub>
+<sub>关键词: 菲特, 休闲和运动, 安卓游戏, 手机游戏, apk下载</sub>
